@@ -1642,3 +1642,6 @@
 "&summary=eli5"
 "&summary=keypoints"
 "+site:deepwiki.com"
+"%20/m0u/"
+"/todas/descendiente/"
+"&searchType=smart&searchScope=CCS_PALATINE"
