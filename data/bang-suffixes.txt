@@ -1645,3 +1645,4 @@
 "%20/m0u/"
 "/todas/descendiente/"
 "&searchType=smart&searchScope=CCS_PALATINE"
+"+is:sfw"
